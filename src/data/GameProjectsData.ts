@@ -1,21 +1,28 @@
 import ProjectData from '@/data/ProjectData'
 
 export default [
-    new ProjectData("project-1", "Echoes Unbound", "img/projects/EU_MainMenu.png", `
+    new ProjectData("project-1", "Echoes Unbound", "img/projects/EchoesUnbound.png", `
     <div class="paragraph">
     <div class="paragraph center">
-    <img src="img/projects/EU_MainMenu.png" class="banner" />
+    <img src="img/projects/EchoesUnbound.png" class="banner" />
     </div>
      <strong>Echoes Unbound</strong> is my senior project I worked on for a semester. It is a tower defense game similar to Bloons Tower Defense, that also takes inspiration from Pokemon. 
      In the game you are able to catch creatures called echoes while taking on different levels filled with enemy robots. Currently the Demo from my senior project only has 12 Echoes, 5 Enemies, and 2 fully playable levels.
      I plan on continuing this project though, so there will be more to come!
     </div>
-    <div class="paragraph center">\
-        <video src="img/projects/EU_Gameplay.mp4" autoplay loop muted playsinline class="gif"></video>
-        <video src="img/projects/EU_Fusions.mp4" autoplay loop muted playsinline class="gif"></video>
-    </div>
-    <div class="notice">
-     Trailer and Download Version Coming Soon!
+    <div class="carousel-wrap">
+        <button class="carousel-btn prev" onclick="var c=this.parentElement.querySelector('.carousel');var end=c.scrollWidth-c.clientWidth;c.scrollTo({left:c.scrollLeft<=5?end:c.scrollLeft-c.clientWidth,behavior:'smooth'})">&#8249;</button>
+        <div class="carousel">
+            <iframe src="https://www.youtube.com/embed/Ubheumvf9rs" allowfullscreen></iframe>
+            <img src="img/projects/EU_Collection.png" />
+            <img src="img/projects/EU_Fusion.png" />
+            <img src="img/projects/EU_Selection.png" />
+            <img src="img/projects/EU_Gameplay.png" />
+        </div>
+        <button class="carousel-btn next" onclick="var c=this.parentElement.querySelector('.carousel');var end=c.scrollWidth-c.clientWidth;c.scrollTo({left:c.scrollLeft>=end-5?0:c.scrollLeft+c.clientWidth,behavior:'smooth'})">&#8250;</button>
+   </div>
+   <div class="notice">
+      <a href="https://github.com/JoeInv/Echoes-Unbound/releases/tag/v0.1.0-demo">Try the Demo on Windows!</a>
     </div>
 
     <div class="paragraph">

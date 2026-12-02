@@ -29,10 +29,60 @@
         height: auto;
     }
 
+    .carousel {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 10px;
+        margin: 20px 0;
+        background: #111;
+
+        > * {
+            flex: 0 0 100%;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            scroll-snap-align: center;
+            border: 0;
+            object-fit: contain;
+        }
+    }
+
+    .carousel-wrap {
+    position: relative;
+    margin: 20px 0;
+
+    .carousel {
+        margin: 0;
+    }
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover {
+        background: rgba(0, 0, 0, 0.85);
+    }
+
+    &.prev { left: 10px; }
+    &.next { right: 10px; }
+}
+
     .banner {
         display: block;
         width: 100%;
-        max-height: 300px;
+        max-height: 500px;
         object-fit: cover;
         margin: 0 0 20px 0;
     }
